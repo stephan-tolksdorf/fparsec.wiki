@@ -1,5 +1,3 @@
-# Parsing indentation-based syntax with FParsec
-
 The following sample contains two parser implementations for a simple indentation-based grammar with significant whitespace (look at the end for an example input string). In the first implementation the whitespace parser will backtrack at least once at the end of indented blocks. In the second implementation this is avoided by storing the last parsed indentation count.
 
 ```F#
